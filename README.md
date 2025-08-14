@@ -1,7 +1,5 @@
 # Movie-Recommendation
 
-# movie-recommender-system-tmdb-dataset
-
 A content-based movie recommendation system built using the TMDB 5000 Movies Dataset.
 This system suggests movies to users based on the similarity of movie descriptions, genres, keywords, cast, and crew.
 
